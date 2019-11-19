@@ -14,7 +14,14 @@ In either the Arduino or VSCode IDE, select the DOIT ESP32 DevKit V1(esp32) boar
 * PS2X
 * I2CDev
 * MPU6050
-* ros_lib (see http://wiki.ros.org/rosserial)
+* ros_lib 
+
+### Installing ros_lib 
+See http://wiki.ros.org/rosserial.
+The process is:
+1.  Clone https://github.com/ros-drivers/rosserial.git into a directory under your catkin_ws/src workspace where you build your own ros packages.  The tutorials on www.ros.org explain how to create a catkin workspace if you don't already have one.
+
+
 
 ## Clone repository
 Assuming you have git installed, run this from the command line:
