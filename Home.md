@@ -22,7 +22,7 @@ The [CPU module][4] is an ESP32 running Arduino code. The main reason for choosi
 ### Controller
 ![Controller][Controller]
 
-I'm using a [PS2 controller][5] to manually control the robot. This one has a 2.4GHz link between the handheld part and the 'console'.  The library code is usable but was reverse engineered rather than having full information about the timing requirements. I have a PS3 Bluetooth version in the way.
+I'm using a [PS2 controller][5] to manually control the robot. This one has a 2.4GHz link between the handheld part and the 'console'.  The library code is usable but was reverse engineered rather than having full information about the timing requirements. I have a PS3 Bluetooth version on the way.
 
 ### Sensors
 The [wheel encoders][3] attach to the other end of each wheel axle.  Currently there a just two sensors, one on each rear wheel which is suffcient because both motors on each side are driven at the same speed.  The biggest issue is that they are single channel and not quadrature so don't give direction information. More on that later.
