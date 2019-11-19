@@ -1,7 +1,7 @@
 This is an ongoing experiment with robotic control, navigation and, ultimately collision avoidance.  Be warned that it is an experiment, is totally unsupported and there are things that do not work.  I will try to keep the repo clean enough to build but no guarantees!
 
 ![Three Quarter Front View][ThreeQuarterFrontView]
-![ThreeQuarterRearView][Three Quarter Rear View]
+![ThreeQuarterRearView][ThreeQuarterRearView]
 
 ## Parts
 The links are to the sites where I bought my parts from but recommend you do your own searches.
@@ -27,7 +27,7 @@ I'm using a [PS2 controller][5] to manually control the robot. This one has a 2.
 ### Sensors
 The [wheel encoders][3] attach to the other end of each wheel axle.  Currently there a just two sensors, one on each rear wheel which is suffcient because both motors on each side are driven at the same speed.  The biggest issue is that they are single channel and not quadrature so don't give direction information. More on that later.
 
-![Top View][TopView]
+![TopView][TopView]
 
 The obvious unit on top is the LIDAR[6] module.  The A1 model is not the latest and greatest but much more affordable that the more recent ones.  If your budget stretches that far you can get better range and resolution.
 
