@@ -19,7 +19,7 @@ The [CPU module][4] is an ESP32 running Arduino code. The main reason for choosi
 I'm using a [PS2 controller][5] to manually control the robot. This one has a 2.4GHz link between the handheld part and the 'console'.  The library code is usable but was reverse engineered rather than having full information about the timing requirements. I have a PS3 Bluetooth version on the way.
 
 ## Sensors
-The [wheel encoders][3] attach to the gearbox output, opposite each wheel.  Currently there a just two sensors, one on each rear wheel which is suffcient because both motors on each side are driven at the same speed.  The biggest issue is that they are single channel and not quadrature so don't give direction information. More on that later.
+The [wheel encoders][3] attach to the gearbox output, opposite each wheel.  Currently there a just two sensors, one on each rear wheel which is suffcient because both motors on each side are driven at the same speed.  The biggest issue is that they are single channel and not quadrature so don't give direction information. More on that [here][8].
 
 ![Encoder][Encoder]
 
@@ -51,3 +51,4 @@ The [IMU][7] is a 3 axis-accelerometer and 3-axis gyroscope. I'm waiting for a 9
 [5]:https://www.aliexpress.com/item/32842516438.html
 [6]:https://www.seeedstudio.com/RPLiDAR-A1M8-360-Degree-Laser-Scanner-Kit-12M-Range.html
 [7]:https://www.aliexpress.com/item/2035920870.html
+[8]:https://github.com/wirebadger/smart4wd/wiki/Optical-Encoders
