@@ -49,7 +49,6 @@ LiPo charger
 [TopView]: https://github.com/wirebadger/smart4wd/blob/master/images/TopView.jpg "Top View"
 [Controller]: https://github.com/wirebadger/smart4wd/blob/master/images/Controller.jpg "Controller"
 
-
 [1]:https://www.aliexpress.com/item/32950256629.html
 [2]:https://www.aliexpress.com/item/32688071115.html
 [3]:https://www.aliexpress.com/item/33041014339.html
