@@ -2,7 +2,7 @@ This is an ongoing experiment with robotic control, navigation and, ultimately c
 
 ![Three Quarter Front View][ThreeQuarterFrontView]
 
-See the [parts list][1] page
+There are more photos [here][3] and see the [parts list][1] page for the components.
 
 The platform is logically very similar to a differential two-wheel-drive and steering is accomplished by changing the relative speeds of the wheels on each side.  There is however a lot of wheel slip, as anyone who has driven a skid steer Bobcat around their garden will tell you.  The slip means that odometry from the wheels is of limited use.  My current goal is to fuse the encoder readings with LIDAR derived location and data from the accelerometer and gyroscope.
 
@@ -12,4 +12,5 @@ The on-board processor, an ESP32, interfaces to all the sensors and takes input 
 
 [1]:https://github.com/wirebadger/smart4wd/wiki/Parts-List
 [2]:https://www.ros.org/
+[3]:https://github.com/wirebadger/smart4wd/wiki/Photos
 
