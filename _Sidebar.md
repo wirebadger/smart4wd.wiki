@@ -1,0 +1,1 @@
+ROS stands for Robot Operating System.  It is a set of libraries and tools that makes building complex robots easier.  It has a framework for distributing processing among nodes which means you can partition the robot into more manageable components as well as use pre-built components from others.  It also has a very steep learning curve.
