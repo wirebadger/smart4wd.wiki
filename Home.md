@@ -12,5 +12,5 @@ The on-board processor, an ESP32, interfaces to all the sensors and takes input 
 
 [1]:https://github.com/wirebadger/smart4wd/wiki/Parts-List
 [2]:https://www.ros.org/
-[3]:https://github.com/wirebadger/smart4wd/wiki/Photos
+[3]:https://github.com/wirebadger/smart4wd/wiki/Gallery
 
