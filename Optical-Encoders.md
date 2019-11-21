@@ -8,4 +8,6 @@ The second use for the sensors is to provide speed information for the PID contr
 
 Both of these issues would be helped by adding a second opto-sensor onto each disk.  As long as that sensor is placed at a non-integer number of slots away from the first sensor I can get quadrature outputs and sense direction.  I can also count the edges from the second channel to get a total of 80 position ticks per revolution.
 
-I also already have two 100 cpr encoders on the way that are supposed to have quadrature outputs.  Will update when those arrive.
+I ordered two 100 cpr encoders that were supposed to have quadrature outputs and was disappointed they didn't work at all, not even as single channel encoders.  They're the ones with a metal disk with 100 slots and small sensor with red, blue, black, and yellow wires at around USD$3. I suggest you don't waste dollars on them but, if you do figure out how to make one work, I'd be keen to know how. 
+
+That leaves me with plan B: add a second sensor to the existing wheels to double resolution and get direction. 
