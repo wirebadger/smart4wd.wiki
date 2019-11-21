@@ -18,15 +18,12 @@ In either the Arduino or VSCode IDE, select the DOIT ESP32 DevKit V1(esp32) boar
 
 ### Installing ros_lib 
 See http://wiki.ros.org/rosserial.
-The process is:
-1.  Clone https://github.com/ros-drivers/rosserial.git into a directory under your catkin_ws/src workspace where you build your own ros packages.  The tutorials on www.ros.org explain how to create a catkin workspace if you don't already have one.
-
-
+The process depends a lot on where you have installed ROS and Arduino IDE.  I have Arduino on Windows and ROS under WSL (Windows Subsystem for Linux) so I had to build the ros serial Arduino client under WSL and copy the resulting ros_lib directory back to Windows. 
 
 ## Clone repository
 Assuming you have git installed, run this from the command line:
 
-git clone https://github.com/wirebadger/smart4wd.git
+`git clone https://github.com/wirebadger/smart4wd.git`
 
 
  
