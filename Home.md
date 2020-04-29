@@ -4,7 +4,7 @@ This is an ongoing experiment with robotic control, navigation and, ultimately c
 
 There are more photos [here][3] and see the [parts list][1] page for the components.
 
-Drop down the 'Pages' list to see all the Wiki pages
+Drop down the 'Pages' list on the right to see all the Wiki pages
 
 The platform is logically very similar to a differential two-wheel-drive and steering is accomplished by changing the relative speeds of the wheels on each side.  There is however a lot of wheel slip, as anyone who has driven a skid steer Bobcat around their garden will tell you.  The slip means that odometry from the wheels is of limited use.  My current goal is to fuse the encoder readings with LIDAR derived location and data from the accelerometer and gyroscope.
 
